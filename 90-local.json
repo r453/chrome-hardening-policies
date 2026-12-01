@@ -2,5 +2,10 @@
   "BrowserSignin": 0,
   "HttpsOnlyMode": "force_enabled",
   "BlockThirdPartyCookies": true,
-  "DnsOverHttpsMode": "automatic"
+  "DnsOverHttpsMode": "automatic",
+  "HomepageLocation": "https://yle.fi/uutiset",
+  "HomepageIsNewTabPage": false,
+  "ShowHomeButton": true,
+  "RestoreOnStartup": 4,
+  "RestoreOnStartupURLs": ["https://yle.fi/uutiset"]
 }

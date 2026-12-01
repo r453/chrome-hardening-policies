@@ -64,6 +64,11 @@ Avaimet on järjestetty `10-stig.json`-tiedostossa V-numeron mukaan.
 | HttpsOnlyMode | "force_enabled" | 90-local.json | Pakottaa HTTPS:n |
 | BlockThirdPartyCookies | true | 90-local.json | Täydentää DefaultCookiesSetting-asetusta |
 | DnsOverHttpsMode | "automatic" | 90-local.json | Tarkista vaikutus verkon DNS-suodatukseen |
+| HomepageLocation | "https://yle.fi/uutiset" | 90-local.json | Pakotettu etusivu |
+| HomepageIsNewTabPage | false | 90-local.json | Etusivu ei ole uuden välilehden sivu |
+| ShowHomeButton | true | 90-local.json | Home-painike näkyviin |
+| RestoreOnStartup | 4 | 90-local.json | Avaa määritetty sivu käynnistyksessä |
+| RestoreOnStartupURLs | ["https://yle.fi/uutiset"] | 90-local.json | Käynnistyssivu |
 
 ## Huomioita
 
