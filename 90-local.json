@@ -1,0 +1,6 @@
+{
+  "BrowserSignin": 0,
+  "HttpsOnlyMode": "force_enabled",
+  "BlockThirdPartyCookies": true,
+  "DnsOverHttpsMode": "automatic"
+}
